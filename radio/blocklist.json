@@ -1,0 +1,29 @@
+{
+ "format": 2,
+ "updated": "2026-12-15",
+ "note": "SOLAR-DIAL の一覧から外す局。理由は分類だけを記す（くわしい経緯は公開しない）。このファイルは署名つきで、アプリは署名を確かめてから使う。",
+ "reasons": {
+  "rights": "権利者からの依頼",
+  "regional": "地域を限った配信",
+  "error": "登録内容の誤り"
+ },
+ "stations": [],
+ "urlContains": [
+  {
+   "text": "radiko.jp",
+   "reason": "regional"
+  },
+  {
+   "text": "nhk.or.jp",
+   "reason": "regional"
+  },
+  {
+   "text": "nhk.jp",
+   "reason": "regional"
+  },
+  {
+   "text": "smartstream.ne.jp",
+   "reason": "regional"
+  }
+ ]
+}
